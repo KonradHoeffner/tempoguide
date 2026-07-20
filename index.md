@@ -138,7 +138,7 @@ Those willing to get deep into the weeds will find all the details in the other 
 ## TLDR: Decklist and Sideboard Map v2026-9
 <!--Second place in the <a href="https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481#deck_kirdiekirdie">64 player MTGO challenge of 2026-08-02</a>.-->
 
-### Mainboard
+#### Mainboard
 
 * 3 Nethergoyf
 * 4 Tamiyo, Inquisitive Student
@@ -164,7 +164,7 @@ Those willing to get deep into the weeds will find all the details in the other 
 * 1 Swamp
 * 4 Wasteland
 
-### Sideboard
+#### Sideboard
 
 * 1 Hydroblast
 * 2 Force of Negation
@@ -203,7 +203,7 @@ However with both Energy and Storm being partly red, if those decks become even 
 
 The meta could change at any moment and I'm still not sure what the best shell is around Bilbo, so I recommend looking what ecobaronen is up to right now and aim to update this list soon.
 
-### Printable Sideboard Map
+#### Printable Sideboard Map
 
 <!--
 Assuming the above sideboard and the <a href="#example-tempo-list-with-nethergoyf">stock Nethergoyf maindeck</a>.
@@ -544,23 +544,42 @@ which already provided not that competitive but fun alternate win conditions,
 such as a lock against Black Saga Storm, shutting off their Saga plan as well as their artifact lands + Moxen mana alongside Null Rod.
 Since that time they went from an always-two-off sideboard to a default of zero copies outside of the inbred lands- and 4-5c control heavy paper meta games.
 
-#### 2025-10? Entomb and Nadu ban
-While the UB Reanimator matchup was at least even, this allowed us to relegate the clunky mainboard Nihil Spellbombs to the sideboard, replacing them with Mishra's Baubles.
+#### 2025-11 Entomb and Nadu ban
+While the UB Reanimator matchup was at least even, this allowed us to relegate the clunky mainboard Nihil Spellbombs to the sideboard over Faerie Macabre, replacing them with Mishra's Baubles.
 This was welcome and necessary to have a chance of keeping pace with a lot of graveyard-independent decks like Tron or WR Energy.
 Nadu on the other hand had been a giant thorn in our side; it's ban flipped the Cephalid Breakfast matchup from unfavored to favored and got rid of very unfavored matchups like Nadu Midrange and Nadu Elves altogether.
-As we didn't have any counterplay to Nadu this didn't change our deck however.
+As we didn't have any counterplay to Nadu, this didn't change our deck however.
+
+<mtg-cite name="Kirdie on 2025-11-19">
+Post ban MTGO League match results have been:
+
+<ul>
+<li>20-5 with UB Tempo (one 3-2, three 4-1, [one 5-0](https://www.mtggoldfish.com/deck/7458083))</li>
+<li>5-5 with UBg Tempo</li>
+</ul>
+
+While this is a small sample size, my preliminary conclusions are: 
+
+<ul>
+<li>The deck is still strong or even better than before the bannings.</li>
+<li>Mainboard grave hate is not needed anymore.</li>
+<li>The green splash is not worth it as the mana is weaker but your personal results may vary if you are more comfortable with 3 colors (it is more difficult to fetch correctly).</li>
+</ul>
+</mtg-cite>
 
 #### 2025? Tezzeret
 Tezzeret allows colorless decks to grab Portable Hole, making Null Rod much weaker.
 Since then I went from 2 sideboard slots to mostly 0 (online) to sometimes 1 (paper) as it rarely wins the game on its own nowadays.
 
 #### April 2026: Flow State
+<mtg-cards names="Flow State|Hymn to Tourach|Baleful Strix|Stock Up"></mtg-cards>
 This ultra powerful two mana card advantage spell got instantly incorporated as a playset into UB Midrange, homogenizing the deck as a clear upgrade over already questionable cards like Hymn to Tourach, Baleful Strix and Stock Up.
 UB Tempo with it's already tight decklist, including Nethergoyfs and Mishra's Baubles, had a lot more trouble finding four correct cuts,
 typically cutting both Kaitos and shaving some pair of Nethergoyf, Ponder, Orcish Bowmasters, Daze, Thoughtseize and Brazen Borrower.
 Since then, UB Tempo builds have become more tailored to specific events: 
 A single copy of Kaito has snuck back in against fair decks like tempo mirrors and control.
 Some have cut Bowmasters completely in heavy nonblue metas.
+I have experimented with mainboard Nihil Spellbombs over Mishra's Baubles like in the UB Reanimator era to gain an edge in the Flow State mirrors but found it too much of a liability against decks like Tron or Sneak and Show.
 
 #### May 2026: Undercity Informer ban
 Oops All Spells took a huge hit with the ban of one of its combo creatures, which allowed us to play slower value graveyard hate like Nihil Spellbomb again until Turbo Reanimator became popular again not long afterwards.
@@ -580,6 +599,7 @@ Again, a welcome change to Wizard's usual glacial reaction time; people got tire
 UB has an embarrassment of riches for card advantages now between Tamiyo, Kaito, Flow State and now Bilbo.
 I'm not sure yet what the best shell is but I'm currently trying 4/2/2/2 respectively, following ecobaronen.
 
+<!--
 ### Change Log
 
 #### 2026-08-03
@@ -593,19 +613,6 @@ Add Flow State.
 
 #### 2025-11-26 Updating the stock list for EW 25.
 
-#### 2025-11-19
-Finally updating the guide after the recent bannings of Entomb and Nadu.
-Post ban MTGO League match results have been:
-
-* 20-5 with UB Tempo (one 3-2, three 4-1, [one 5-0](https://www.mtggoldfish.com/deck/7458083))
-* 5-5 with UBg Tempo
-
-While this is a small sample size, my preliminary conclusions are:
-
-* The deck is still strong or even better than before the bannings.
-* Mainboard grave hate is currently not needed anymore.
-* The green splash is not worth it as the mana is weaker but your personal results may vary if you are more comfortable with 3 colors (it is more difficult to fetch correctly).
-
 #### 2025-08-18
 * until further notice I'm on 4 Tamiyo 3 Nethergoyf for a while as Tamiyo is extremely strong against fair blue and also better than Goyf against Lands.
 * due to UB Reanimator currently on 1 Brazen 3 Nihil main, 1 Brazen 1 Faerie side
@@ -613,16 +620,18 @@ While this is a small sample size, my preliminary conclusions are:
 * want to have at least 1 Harbinger again against Lands, Depths, Cloudpost, Forge, Breakfast
 * Elves, Breakfast, Depths and other small creature strategies are on the rise, so after a long time I want include Toxic Deluge again
 * keep main, next sideboard: 0 Faerie 1 Null Rod 1 Harbinger 1 Toxic Deluge
+-->
 
 ## Deck Building
 
 ### Variations and similar decks
-I [Kirdie] used to almost always play the stock Nethergoyf variant because it is so well-balanced with the stable mana base and the pressure against linear decks and to finish in time.
-In early 2026 I have been enjoying 2 Hymn to Tourach and 2 Baleful Strix over Nethergoyfs.
-I have rarely been successful with splashing other colors but feel free to explore different variations especially in a known and very specific local meta game.
+
+I almost always play the stock Nethergoyf variant because it is so well-balanced with the stable mana base and the pressure against linear decks and to finish in time.
+<!--In early 2026 I have been enjoying 2 Hymn to Tourach and 2 Baleful Strix over Nethergoyfs.-->
+I have rarely been successful with splashing other colors but feel free to explore different variations especially in a known and very specific local meta game:
 
 #### Going Bigger
-<mtg-cards names="Murktide Regent|Barrowgoyf|Hymn to Tourach|Baleful Strix|Stock Up"></mtg-cards>
+<mtg-cards names="Murktide Regent|Barrowgoyf"></mtg-cards>
 
 You can try to get an edge in grindy matchups by going slightly bigger and replacing Nethergoyfs and Mishra's Baubles with a third Murktide Regent, mainboard Barrowgoyfs, the fourth copy of Orcish Bowmasters, Baleful Strix, Hymn to Tourach, Dauthi Voidwalkers and/or Stock Up.
 Those variants may go up to 20 lands (e.g. by adding a fifth blue Fetchland or a second Undercity Sewers) and down to two Daze.
@@ -666,14 +675,23 @@ The game was won shortly afterwards and no other card would have done what Withe
 However the next game I was unable to fetch basic Island as the list doesn't include one and just died to Magus of the Moon with little pressure behind it.
 Had I been able to fetch basic Island to play my T1 Tamiyo, I might have had a chance to get a few clues, eventually flip Tamiyo and maybe find an out to Magus such as Hydroblast.
 
-#### Red-based Delver decks
-Red-based Daze decks with Delver or Cori-Steel Cutter are more explosive and kill faster, have reach through Lightning Bolt and bring powerful red sideboard cards like Pyroblast and Meltdown.
+#### White Splash
+<mtg-cards names="Swords to Plowshares|Deafening Silence|Containment Priest"></mtg-cards>
+
+In a format dominated by fair creature decks, a white splash mainly for Swords to Plowshares has historically been a way to go over the top,
+but this is currently not a popular choice because you would either be too succeptible to Wasteland or would have to go down on your own Wastelands, which is currently way too important.
+A very light white splash (single Tundra main or side) can however enable the extremely powerful white combo hate permanents, because those decks don't play Wasteland:
+
+* Deafening Silence at CMC 1 can single-handedly win against Storm strategies, where you are often dead before you can deploy a Dampening Sphere. It is also great against 8 Cast / Affinity, Mystic Forge and various Fantasticcar decks .
+* Containment Priest can be game over against Sneak and Show and Turbo Reanimator, where it beats Reanimate effects as well as the Show and Tell juke.
+
+#### UR Tempo
+Red-based Daze decks with Delver and Cori-Steel Cutter or both are more explosive and kill faster, have reach through Lightning Bolt and bring powerful red sideboard cards like Pyroblast and Meltdown.
 UB Tempo is slower, has a more stable mana bases, can go longer through card advantage with Tamiyo and can kill high toughness creatures easier with black removal spells.
 
 
 
-
-### Lands
+### Mana Base
 <mtg-cards names="Underground Sea|Polluted Delta|Flooded Strand|Bloodstained Mire|Undercity Sewers|Island|Swamp|Wasteland"></mtg-cards>
 
 You don't really have to think about tuning the mana base because it's always the same 19.

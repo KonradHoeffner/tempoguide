@@ -1689,12 +1689,24 @@ With this strategy you have a strong late game with great top decks but you need
 Mulliganing hands with only one colored mana source with no cantrip may be necessary as you don't have free countermagic to bridge you over.
 On the draw, bring out 1-2 Kaito and keep 1-2 FoW/Thoughtseize/Daze in, I'm not sure which ones, to not get overrun early.
 
-### UW Blink
-<mtg-cards names="Phelia, Exuberant Shepherd|Stifle|Quantum Riddler|Tamiyo, Inquisitive Student|Teferi, Time Raveler"></mtg-cards>
+### UW Tempo (Azorius Blink)
+<mtg-cards names="Phelia, Exuberant Shepherd|Quantum Riddler|Stifle|Tamiyo, Inquisitive Student|Swords to Plowshares"></mtg-cards>
+
+#### Their Gameplan
+
+##### Mana Denial
+<mtg-cards names="Stifle|Wasteland"></mtg-cards>
+Be very careful with our early mana development or they can just Stifle+Wasteland us out of the game.
+Don't forget that they can also Stifle our Wasteland which can throw us far behind as well.
+
+##### Phelia + Riddler
+<mtg-cards names="Phelia, Exuberant Shepherd|Quantum Riddler"></mtg-cards>
+Congratulations, you survived the early game!
+
 
 Despite being in the UW control colors, this is more of a tempo/midrange deck with lots of creatures and a heavy mana denial package of Daze, Wasteland and Stifle.
 You should sideboard accordingly: keep and board creatures and removal in, Forces out.
-Since Flow State and with two Snuff Outs the matchup is not that bad as long as you are very careful with your early mana development.
+Since Flow State and with two Snuff Outs the matchup is not that bad.
 For example if they T1 play a blue source and pass, be very careful of playing around Stifle.
 Similar to UW Stiflenought, they have the blink/Stifle synergies but to a lesser extent, with Quantum Riddler being their only Stifle payoff.
 There are other good flicker targets like Tamiyo, Teferi and your Murktide but if you are sufficiently ahead you can often survive that, so Phelia is not always an immediate must-kill target.
@@ -1703,7 +1715,7 @@ Post sideboard they sometimes have Rest in Peace which wasn't great vs Tempo in 
 If the other decks ever catch on and try to punish our increased graveyard reliance, it may make sense play at least one copy of Kaito again.
 They can also bring in one or two copies of Wrath of the Skies but don't overrespect that because intentionally limiting your board presence can give them too much of a comeback potential and Quantum Riddler makes their late game extremely strong, undoing your earlier Thoughtseizing, so getting them low with Nethergoyf beats and finishing them off with Bowmasters is a better strategy than just controlling their hand and keeping the game even.
 However if you know or suspect a removal heavy hand, playing creatures into their removal is also not helpful, in which case just chaining Flow States first can be a great way to win the resource battle.
-If you have Nihil Spellbomb available and they have graveyard synergies like Murktide Regent or Snapcaster Mage I would also bring it in.
+If you have Nihil Spellbomb available and they don't bring in Rest in Peace G2 then you can bring in Nihil Spellbomb G3 as it makes Murktide and Tamiyo weaker, but only consider it you have nothing better.
 
 ### Stiflenought
 

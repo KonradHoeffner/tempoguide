@@ -143,7 +143,7 @@ Those willing to get deep into the weeds will find all the details in the other 
 * 3 Nethergoyf
 * 4 Tamiyo, Inquisitive Student
 * 2 Orcish Bowmasters
-* 2 Metamorphosis Fanatic 
+* 2 Metamorphosis Fanatic
 * 2 Kaito, Bane of Nightmares
 * 4 Brainstorm
 * 3 Ponder
@@ -230,10 +230,11 @@ See the matchup section for detailed explanations and adaptations based on your 
 | **** | | | |
 | **Elves**         |+2 Edict +2 FoN +board wipes and Cage if you have them       | -3 Daze -? | Barrowgoyf too easy to stall, OTD can keep Daze instead of FoN |
 | **** | | | |
-| **Eldrazi**       | +3 Consign +2 Barrow +2 Edict                 | -3 Daze -4 Bowmaster |        |
-| **Red Prison**    | +3 Consign +2 Barrow +2 Edict +2 Hydro +2 FoN | -3 Daze -4 Bowmaster -4 Seize |        |
+| **Eldrazi**       | +4 Consign +2 Barrow +2 Edict                 | -3 Daze -4 Bowmaster -1 Ponder |        |
+| **Red Prison**    | +4 Consign +2 Barrow +2 Edict +2 Hydro +2 FoN | -3 Daze -4 Bowmaster -4 Seize -1 ?|        |
 | **UR Artifacts and Rx Painter**       | +3 Consign +2 Barrow +2 Edict +2 Hydro +2 Nihil | -3 Daze -4 FoW -4 ? | Bowmaster is good now vs Goblin Welder and Melded Moxite  |
-| **Affinity** | +2 Consign +1 Null Rod +1 Damping Sphere +2 Barrow +2 FoN +1 Brazen | -2 Daze -2 Push -2 Mishra's Bauble -3 Nethergoyf | control style, assuming Chalice and grave hate |
+| **8 Cast** | +4 Consign +2 Barrow | -3 Daze -? | |
+| **Affinity** | +4 Consign +2 Barrow | -3 Daze -3 Bowmaster | control style, assuming Chalice and grave hate |
 | **** | | | |
 | **Cloudpost, Forge, Tron**     | +4 Consign +2 Edict +2 FoN | -4 Push -2 Snuff -2 Bowmaster  | |
 | **** | | | |
@@ -241,9 +242,10 @@ See the matchup section for detailed explanations and adaptations based on your 
 | **[Doomsday](#doomsday)** | +2 Edict +2 FoN | -1 Push/Snuff -2 Daze -1 Daze/Wasteland | Assuming postboard Barrowgoyfs |
 | **[Turbo Doomsday](#doomsday)** | +2 Edict +2 FoN +2 Consign | -4 Push/Snuff -2 Daze | If they have The One Ring or no creatures postboard |
 | **High Tide** | +2 FoN +2 Consign | -3 Push -1 Snuff  | Keep some removal and don't bring in Consign if they have Tamiyo or Samut |
-| **The Epic Storm** | +2 FoN +3 Consign +2 Hydro | -3 Push -2 Bowmasters -2 Snuff   | If you have less than 2 Hydro consider Snuff against Hexing Squelcher |
+| **The Epic Storm** | +2 FoN +4 Consign +2 Hydro | -3 Push -3 Bowmasters -2 Snuff   | If you have less than 2 Hydro consider Snuff against Hexing Squelcher |
 | **Sneak and Show** | +2 FoN +2 Hydro | -3 Push -1 Brazen | Consign if Ring, Yggdrasil or Defense Grid |
 | **Omni Show** | +2 FoN +2 ? +1 Edict? | -3 Push -2 Snuff | Consign if Ring, Yggdrasil or Defense Grid |
+| **Necrodominance Combo** |+2 FoN +2 Hydro +1 Consign |-3 Push -2 Snuff | |
 | **** | | | |
 | **Lands** | +2 FoN +2 Nihil +4 Consign +2 Edict | -3 Push -2 Snuff -4 Bowmasters -3 Daze | |
 | **GW Depths** | +2 FoN +2 Edict | -4 Bowmasters -2 Daze | |
@@ -257,16 +259,15 @@ See the matchup section for detailed explanations and adaptations based on your 
 | **Oops w/o  Pact**|+2 Nihil +3 Consign +2 FoN                  | -4 Bowmaster -2 Push -1 Snuff | creature juke possible |
 | **[Dredge](#dredge)**|+2 Nihil +3 Consign +2 FoN +2 Hydro +2 Barrowgoyf(?)               | -4 Bowmaster -2 Push -1 Snuff -? |  |
 | **** | | | |
-| **Necrodominance Combo** | | | |
 | **** | | | |
 | **[UB Reanimator](#ub-reanimator)** |+2 Nihil   | ? TODO | |
-| **Jeskai Control** | TODO | | |
-| **Jeskai Wizards** | TODO | | |
+| **Jeskai Control** | +2 Hydro +1 Barrow +2 FoN ? +Nihi?| -3 Push -2 Daze | TODO |
+| **Jeskai Wizards** | +2 Hydro +1 Barrow ? +Nihil?| -3 Daze ? | TODO |
 | **BUG Beans** | TODO | | |
-| **4-5c Beans** | TODO | | |
-| **Cascade Crash** | +2 Consign +2 FoN  | -? TODO | potentially Hydro |
+| **4-5c Beans** | +2 Barrow +2 Edict | -3 Push -1 Daze ?| Harbinger if you have it |
+| **[Cascade Crash](#cascade-crash)** |+2 FoN +4 Consign +2 Barrow  | -3 Bowmaster -3 Push -2 Daze | Edict? Hydro against Minsc and Boo?|
 | **Maverick** | | | |
-| **Initiative Stompy** | TODO | | |
+| **WR Initiative** |+2 FoN + 2 Barrow +4 Consign +2 Hydro | -3 Daze -3 Bowmaster -2 Tamiyo -1 Ponder -1 Thoughtseize | |
 | **** | | | |
 
 
@@ -371,12 +372,12 @@ Here is how I see the fair Dimir Spectrum based on typical card counts (e.g. you
 |Lands|18-19      |**19** |**20**       |20|
 |Daze       |4      |**2-3** |**2**       |0|
 |Wasteland  |4      |**4**    |**4**       |0|
-|Basics     |2      |**2**    |**2-3**     |3+| 
+|Basics     |2      |**2**    |**2-3**     |3+|
 |1 MV Threats\*\*|8 |**3-4**    |**0**       |0|
 |Tamiyo     |0|**4**|**4**|4|
 
 \* You could call that "Tempo" as well but this nomenclature makes it easier to differentiate.<br>
-\*\* Other than Tamiyo, e.g. Nethergoyf, Moonshadow, Delver of Secrets. 
+\*\* Other than Tamiyo, e.g. Nethergoyf, Moonshadow, Delver of Secrets.
 
 ## A Short History of UB Tempo
 
@@ -522,7 +523,7 @@ Not having FoW of course opens you up to getting double forced and Entomb-Reanim
 #### 2025? Troll Ban
 <mtg-todo></mtg-todo>
 Troll was very hard to beat in combat due to its "super menace".
-Losing 
+Losing
 
 
 ##### Sideboard flexibility
@@ -558,7 +559,7 @@ Post ban MTGO League match results have been:
 <li>5-5 with UBg Tempo</li>
 </ul>
 
-While this is a small sample size, my preliminary conclusions are: 
+While this is a small sample size, my preliminary conclusions are:
 
 <ul>
 <li>The deck is still strong or even better than before the bannings.</li>
@@ -576,7 +577,7 @@ Since then I went from 2 sideboard slots to mostly 0 (online) to sometimes 1 (pa
 This ultra powerful two mana card advantage spell got instantly incorporated as a playset into UB Midrange, homogenizing the deck as a clear upgrade over already questionable cards like Hymn to Tourach, Baleful Strix and Stock Up.
 UB Tempo with it's already tight decklist, including Nethergoyfs and Mishra's Baubles, had a lot more trouble finding four correct cuts,
 typically cutting both Kaitos and shaving some pair of Nethergoyf, Ponder, Orcish Bowmasters, Daze, Thoughtseize and Brazen Borrower.
-Since then, UB Tempo builds have become more tailored to specific events: 
+Since then, UB Tempo builds have become more tailored to specific events:
 A single copy of Kaito has snuck back in against fair decks like tempo mirrors and control.
 Some have cut Bowmasters completely in heavy nonblue metas.
 I have experimented with mainboard Nihil Spellbombs over Mishra's Baubles like in the UB Reanimator era to gain an edge in the Flow State mirrors but found it too much of a liability against decks like Tron or Sneak and Show.
@@ -593,7 +594,7 @@ reigning in Tron the recently dominating Tron decks early instead of letting the
 I rate this as quite a light touch as the key pieces of Planar Nexus and The One Ring are still legal, and except Tron's play and win rate to bounce right back in case Fantasticar gets banned.
 
 #### August 10 2026: Fantasticar ban
-Again, a welcome change to Wizard's usual glacial reaction time; people got tired of Fantasticar pretty quickly and Wizards acted quickly and decisively. 
+Again, a welcome change to Wizard's usual glacial reaction time; people got tired of Fantasticar pretty quickly and Wizards acted quickly and decisively.
 
 #### August 11 2026: Bilbo, Thief in the Night
 UB has an embarrassment of riches for card advantages now between Tamiyo, Kaito, Flow State and now Bilbo.
@@ -1320,7 +1321,7 @@ If our hand contains a Polluted Delta, a basic Island or Swamp and the opposite 
 
 See the [Cephalid Breakfast matchup section](#the-ponder-no-shuffle-bluff).
 
-#### 
+####
 #### Murktide
 
 TODO: fetch first main to pretend murk against Nihil
@@ -1478,7 +1479,7 @@ My transformative experience was trying to switch from UB Tempo to "DDFT" (Dooms
 where I felt it was a strong contender due the deck having a great synergy between a very strong quick combo and a grindy fair game plan.
 I got around 60% win rate with the deck in the comfort of my home in leagues where I could look up my opponents and take my sweet time to build a pile,
 but I got crushed 0-4 in the Eternal Weekend EU 2024 side event after which I frantically tried to assemble an UB Tempo list that night and the next morning.
-Thanks to friends I got the deck together minutes before the main event and even survived a deck check but couldn't find Shoot the Sheriff, 
+Thanks to friends I got the deck together minutes before the main event and even survived a deck check but couldn't find Shoot the Sheriff,
 causing me to lose to a Masticore from Mystic Forge with a Go for the Throat in hand, but thankfully the Null Rods carried this and the other Forge matchups.
 I achieved a personal record large event result of <a href="https://mtgdecks.net/Legacy/dimir-tempo-decklist-by-konrad-hoeffner-2298804">7-3-1 (ID)</a> due to being so experienced and comfortable with the deck to carry me through a wide variety of stressful situations.
 Now I always play UB Tempo at a competitive event and just have to decide about variation (with or without Nethergoyf) and a few flex slots, which conserves a lot of mental energy and lets me rely on experience from more than 1000 matches.
@@ -2114,7 +2115,9 @@ Be prepared to have your lands iced and your graveyard Endurance-d.
 ##### In
 <mtg-cards names="Consign to Memory|Hydroblast|Force of Negation|Barrowgoyf|Engineered Explosives|Sheoldred's Edict|Flusterstorm"></mtg-cards>
 
-Postboard is even better because Consign to Memory is a clean answer to the cascade trigger and Hydroblast is very efficient as well.
+Postboard is even better because Consign to Memory is a clean answer to the cascade trigger.
+Hydroblast is very efficient as well however they don't have that many targets: usually Fire / Ice, rarely Blood Moon and Minsc and Boo,
+and Hydroblasting the Violent Outburst does not stop the cascade trigger, so I'm not sure if it's worth bringing in.
 Barrowgoyf just completely outclasses their threats.
 I rarely include it but if you do, Flusterstorm is amazing as well.
 They can prolong the game with Brazen Borrower but pitching Spirit Guides means that they should be empty handed quickly.
@@ -2123,7 +2126,7 @@ Just be careful with postboard Mystical Dispute and Blood Moon if they even brin
 ##### Out
 <mtg-cards names="Nihil Spellbomb|Orcish Bowmasters|Daze"></mtg-cards>
 
-### Initiative Stompy
+### WR Initiative
 <mtg-cards names="Cavern of Souls|Ancient Tomb|City of Traitors|Chrome Mox|Caves of Chaos Adventurer|Magus of the Moon|Seasoned Dungeoneer"></mtg-cards>
 
 The initiative is a very unique and descriptively named mechanic.
@@ -2134,7 +2137,6 @@ However those starts are rare since the banning of the three mana White Plume Ad
 Thus I find it hard to mulligan an otherwise great hand just because it doesn't have a Force that may not even work if they have Cavern.
 All of your cards do something in the matchup and most of your sideboard is relevant as well so we need to make some hard and disciplined choices in sideboarding, mulliganing and playing of the early turns.
 Also as difficult as dealing with the Initiative can be, at least it is a 4 mana effect that you can sometimes come back from compared to a resolved The One Ring, which is almost unbeatable for us.
-
 
 #### Sideboarding
 
@@ -3313,7 +3315,7 @@ Esper Vial:
 
 ## How to Improve
 
-| Extremely Important | MTGO, play a **LOT**  | 
+| Extremely Important | MTGO, play a **LOT**  |
 | Helpful | Local Events, Pair Playing, Focused Practice, Study Decklists, Group Training Programs, Coaching |
 | Marginal Gains | Watch Gameplay Videos  |
 | Just for Fun | Podcasts |

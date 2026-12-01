@@ -131,7 +131,7 @@ customElements.define('mtg-cite', Cite);
 
 ## Introduction
 If you just want to pick up the deck quickly, the TLDR section is for you.
-Others need to know why the deck is build the way it is, why some cards currently make the cut while others don't.
+Others need to know why the deck is built the way it is, why some cards currently make the cut while others don't.
 This can help adapt faster to future changes, when a now useless card may become great all of a sudden.
 Those willing to get deep into the weeds will find all the details in the other sections.
 
@@ -242,8 +242,8 @@ See the matchup section for detailed explanations and adaptations based on your 
 | **[Turbo Doomsday](#doomsday)** | +2 Edict +2 FoN +2 Consign | -4 Push/Snuff -2 Daze | If they have The One Ring or no creatures postboard |
 | **High Tide** | +2 FoN +2 Consign | -3 Push -1 Snuff  | Keep some removal and don't bring in Consign if they have Tamiyo or Samut |
 | **The Epic Storm** | +2 FoN +3 Consign +2 Hydro | -3 Push -2 Bowmasters -2 Snuff   | If you have less than 2 Hydro consider Snuff against Hexing Squelcher |
-| **Sneak and Show** | +2 FoN +2 Hydro | -3 Push -1 Brazen | Consign if Ring, Yggrdrasil or Defense Grid |
-| **Omni Show** | +2 FoN +2 ? +1 Edict? | -3 Push -2 Snuff | Consign if Ring, Yggrdrasil or Defense Grid |
+| **Sneak and Show** | +2 FoN +2 Hydro | -3 Push -1 Brazen | Consign if Ring, Yggdrasil or Defense Grid |
+| **Omni Show** | +2 FoN +2 ? +1 Edict? | -3 Push -2 Snuff | Consign if Ring, Yggdrasil or Defense Grid |
 | **** | | | |
 | **Lands** | +2 FoN +2 Nihil +4 Consign +2 Edict | -3 Push -2 Snuff -4 Bowmasters -3 Daze | |
 | **GW Depths** | +2 FoN +2 Edict | -4 Bowmasters -2 Daze | |
@@ -386,7 +386,7 @@ If you notice anything missing or incorrect in my unfinished recollection of the
 
 #### The before times: Death's Shadow, Scam, Rescaminator
 
-<mtg-cards names="Death's Shadow|Grief|Troll of Khazad-Dûm|Reanimate|Archon of Cruelty|Entomb"></mtg-cards>
+<mtg-cards names="Death's Shadow|Grief|Troll of Khazad-dûm|Reanimate|Archon of Cruelty|Entomb"></mtg-cards>
 
 <mtg-todo></mtg-todo>
 With "UB Tempo", this guide solely refers to the midrangy archetype made possible by Modern Horizons 3, which is also the time I started playing it.
@@ -547,19 +547,19 @@ Since that time they went from an always-two-off sideboard to a default of zero 
 #### 2025-10? Entomb and Nadu ban
 While the UB Reanimator matchup was at least even, this allowed us to relegate the clunky mainboard Nihil Spellbombs to the sideboard, replacing them with Mishra's Baubles.
 This was welcome and necessary to have a chance of keeping pace with a lot of graveyard-independent decks like Tron or WR Energy.
-Nadu on the other hand had been a giant thorn in our side; it's ban flipped the Cephalid Breakfast matchup from unfavored to favored and got rid of very unfavored matchups like Nadu Midrange and Nadu Elves alltogether.
+Nadu on the other hand had been a giant thorn in our side; it's ban flipped the Cephalid Breakfast matchup from unfavored to favored and got rid of very unfavored matchups like Nadu Midrange and Nadu Elves altogether.
 As we didn't have any counterplay to Nadu this didn't change our deck however.
 
 #### 2025? Tezzeret
 Tezzeret allows colorless decks to grab Portable Hole, making Null Rod much weaker.
-Since then I went from 2 sideboard slots to mostly 0 (online) to sometimes 1 (paper) as it rarely wins the game on it's own nowadays.
+Since then I went from 2 sideboard slots to mostly 0 (online) to sometimes 1 (paper) as it rarely wins the game on its own nowadays.
 
 #### April 2026: Flow State
 This ultra powerful two mana card advantage spell got instantly incorporated as a playset into UB Midrange, homogenizing the deck as a clear upgrade over already questionable cards like Hymn to Tourach, Baleful Strix and Stock Up.
 UB Tempo with it's already tight decklist, including Nethergoyfs and Mishra's Baubles, had a lot more trouble finding four correct cuts,
 typically cutting both Kaitos and shaving some pair of Nethergoyf, Ponder, Orcish Bowmasters, Daze, Thoughtseize and Brazen Borrower.
 Since then, UB Tempo builds have become more tailored to specific events: 
-A single copy of Kaito has snook back in against fair decks like tempo mirrors and control.
+A single copy of Kaito has snuck back in against fair decks like tempo mirrors and control.
 Some have cut Bowmasters completely in heavy nonblue metas.
 
 #### May 2026: Undercity Informer ban
@@ -577,7 +577,7 @@ I rate this as quite a light touch as the key pieces of Planar Nexus and The One
 Again, a welcome change to Wizard's usual glacial reaction time; people got tired of Fantasticar pretty quickly and Wizards acted quickly and decisively. 
 
 #### August 11 2026: Bilbo, Thief in the Night
-UB has an embarassement of riches for card advantages now between Tamiyo, Kaito, Flow State and now Bilbo.
+UB has an embarrassment of riches for card advantages now between Tamiyo, Kaito, Flow State and now Bilbo.
 I'm not sure yet what the best shell is but I'm currently trying 4/2/2/2 respectively, following ecobaronen.
 
 ### Change Log
@@ -632,7 +632,7 @@ Those variants may go up to 20 lands (e.g. by adding a fifth blue Fetchland or a
 
 <mtg-cite name="ecobaronen">
 I want to splash red if I go to Italy and play paper.
-Haha. I loved this splash when Show and Tell and Stock Ups were heavily played. Let’s say Painter became a 15% deck, then I would love Meltdown as well.
+Haha. I loved this splash when Show and Tell and Stock Ups were heavily played. Let's say Painter became a 15% deck, then I would love Meltdown as well.
 </mtg-cite>
 
 #### Green Splash
@@ -712,7 +712,7 @@ Large and cheap beater, good blocker, enables Kaito and can even sometimes come 
 Can grow Murktide Regent for lethal, weak to an anti-graveyard meta (Rest in Peace, Nihil Spellbomb, Leyline of the Void, Dauthi Voidwalker).
 Against Izzet try to play at 3/4 or with instant speed growth to 3/4.
 Normally you want to attack first and then cast your spells to get more information but Nethergoyf often prefers the other way around so if you spells get countered you may attack for more.
-Sometimes you don’t have a land in the graveyard and it’s good to fetch before attacking.
+Sometimes you don't have a land in the graveyard and it's good to fetch before attacking.
 Against damage based removal, consider delaying Nethergoyf until it survives.
 For example T1 Ponder, T2 Brainstorm fetch Nethergoyf plays around Lightning Bolt. Alternatively you can also just fetch and Ponder and bait them into bolt, then save it with an instant.
 You can force a delirious DRC to attack, then clear their graveyard with Nihil Spellbomb in the attack step, then block and kill it with Nethergoyf.
@@ -792,13 +792,13 @@ Barrowgoyf: Red Stompy, Izzet, UB Tempo.
 Kills most relevant creatures in Legacy, so play 4.
 Try to leave a fetch land or bauble uncracked if 3 and 4 mana creatures like Barrowgoyf or Magus of the Moon are relevant in the matchup.
 Against Moon Stompy, Fatal Push is often useless as you can not fetch with a Blood Moon in play, so consider leaving a clue uncracked as long as you don't play Null Rod.
-You can target any creature with Fatal Push, even if it doesn’t have an effect.
+You can target any creature with Fatal Push, even if it doesn't have an effect.
 
 #### Brazen Borrower
 <mtg-card name="Brazen Borrower // Petty Theft"></mtg-card>
 
-Can bounce stuff that Fatal Push doesn’t hit, like Murktide Regent, Chalice of the Void, Ensnaring Bridge, Marit Lage, a flipped Tamiyo and much much more.
-While bounce is less powerful than removal in a vacuum, UB doesn’t have flexible 2 mana removal spells like Molten Collapse or Witherbloom Command, so this is currently our best option.
+Can bounce stuff that Fatal Push doesn't hit, like Murktide Regent, Chalice of the Void, Ensnaring Bridge, Marit Lage, a flipped Tamiyo and much much more.
+While bounce is less powerful than removal in a vacuum, UB doesn't have flexible 2 mana removal spells like Molten Collapse or Witherbloom Command, so this is currently our best option.
 Maybe Wizards will print a UB command in the future?
 Can also bait an opponent to play Orcish Bowmasters on the 3/1, allowing you to follow up with your own Bowmasters.
 You can also build your own Vindicate with Petty Theft + Thoughtseize.
@@ -867,10 +867,10 @@ However in the current meta only Orcish Bowmasters sees widespread play.
 It can also break through a Chancellor of the Annex trigger on the play to enable turn 1 plays like Thoughtseize or Ponder for Force of Will.
 
 <!--
-A bit expensive but great against control and also in fair matchups that don’t swarm with creatures, so it feels more widely applicable than Court of Cunning and other anti-control cards.
+A bit expensive but great against control and also in fair matchups that don't swarm with creatures, so it feels more widely applicable than Court of Cunning and other anti-control cards.
 As it can tap Elvish Reclaimer and a Marit Lage created on the opponents turn and  is immune to Maze of Ith, it also feels useful against lands as long as you get to 3 mana.
-2UB, 4 Loyalty: too expensive but we usually use the Ninjutsu 1UB: Preferably return a Nethergoyf or Tamiyo to your hand to put it directly into play, bypassing countermagic. As this deck is low on lands and uses Wastelands for tempo, 2UB is too much so you hardcast it. On MTGO, make sure to enable stops in your block (if you prefer to hit for 3) and combat damage phases (if you want to hit for more) so you won’t miss your window to use this!
-During your turn, Kaito is a 3/4 creature with hexproof. Together with the -2, this static ability makes him extremely hard to be killed by opponents who don’t swarm the board with creatures. Other than getting attacked, the only common ways to remove him are REB, Brazen Borrower, Leyline Binding, Prismatic Ending for 4, Sheoldreds Edict, Teferi + Sweeper, Brainstorm + Terminus.
+2UB, 4 Loyalty: too expensive but we usually use the Ninjutsu 1UB: Preferably return a Nethergoyf or Tamiyo to your hand to put it directly into play, bypassing countermagic. As this deck is low on lands and uses Wastelands for tempo, 2UB is too much so you hardcast it. On MTGO, make sure to enable stops in your block (if you prefer to hit for 3) and combat damage phases (if you want to hit for more) so you won't miss your window to use this!
+During your turn, Kaito is a 3/4 creature with hexproof. Together with the -2, this static ability makes him extremely hard to be killed by opponents who don't swarm the board with creatures. Other than getting attacked, the only common ways to remove him are REB, Brazen Borrower, Leyline Binding, Prismatic Ending for 4, Sheoldreds Edict, Teferi + Sweeper, Brainstorm + Terminus.
 +1: Get an emblem giving all your Ninjas +1/+1. It only buffs Kaito but it stacks and if you always use it, he does 3/8/14/20 damage cumulatively.
 0: Surveil 2, then draw a card if an opponent lost life this turn, Draws cards and the surveil helps Nethergoyf, Frog, Murktide, Counterbalance (if you keep both) and Tamiyo -3.
 -2: Tap target creature and put a stun counter on it. If the opponent has only one creature, you can 4->2->3->1->2->0 and tap it for 6 turns after which Kaito dies and you did 21 damage.
@@ -925,7 +925,7 @@ After the Entomb ban, Dauthi Voidwalker is even less viable now so I currently d
 
 Eco:
 
-* Dauthi Voidwalker: I like this card because it’s never a bad draw and some decks HAVE to remove it. You have to play this on TOP of your normal graveyard hate because it doesn’t let you keep more hands vs. Oops.
+* Dauthi Voidwalker: I like this card because it's never a bad draw and some decks HAVE to remove it. You have to play this on TOP of your normal graveyard hate because it doesn't let you keep more hands vs. Oops.
 * Stock Up: If the format slows down significantly, we can play this card. For example if Beanstalk becomes a good deck.
 * 2nd Sewers: If you play a slightly bigger version with 20 lands, I like 2nd Sewers.
 
@@ -938,14 +938,14 @@ Eco:
 <mtg-cards names="Hydroblast|Blood Moon|Sneak Attack|Dragon's Rage Channeler|Goblin Welder|Burning Wish"></mtg-cards>
 
 <mtg-cite name="Ecobaronen">
-Look at combined amount of Moon, Sneak (not Omni), red Daze, red Painter and red Storm. I’ll play 0-2 copies depending on the meta game share.
+Look at combined amount of Moon, Sneak (not Omni), red Daze, red Painter and red Storm. I'll play 0-2 copies depending on the meta game share.
 </mtg-cite>
 
 #### Consign to Memory
 <mtg-cards names="Consign to Memory|Thought-Knot Seer|Mystic Forge|Ugin, Eye of the Storms|Painter's Servant|Mox Diamond|Flickerwisp"></mtg-cards>
 
 <mtg-cite name="Ecobaronen">
-After Eldrazi’s ban [Mycospawn ... in ... (TODO)], this is mainly a hate card for Mystic Forge.
+After Eldrazi's ban [Mycospawn ... in ... (TODO)], this is mainly a hate card for Mystic Forge.
 It also helps vs. Painter, Lands and D+T, so the combined amount of those + Forge is what you need to think about.
 </mtg-cite>
 
@@ -955,12 +955,12 @@ Consign is also great against [suspend (best target is the final trigger)](#susp
 
 <mtg-cite name="Suspend rules" href="https://blogs.magicjudges.org/rules/comprehensive-rules/#rule-702-62a">
 702.62a Suspend is a keyword that represents three abilities.
-The first is a static ability that functions while the card with suspend is in a player’s hand.
+The first is a static ability that functions while the card with suspend is in a player's hand.
 The second and third are triggered abilities that function in the exile zone.
-“Suspend N—[cost]” means “If you could begin to cast this card by putting it onto the stack from your hand, you may pay [cost] and exile it with N time counters on it.
-This action doesn’t use the stack,” and “At the beginning of your upkeep, if this card is suspended, remove a time counter from it,” and <b>“When the last time counter is removed from this card, if it’s exiled, you may play it without paying its mana cost if able.
-If you don’t, it remains exiled.
-If you cast a creature spell this way, it gains haste until you lose control of the spell or the permanent it becomes.”</b>
+"Suspend N—[cost]" means "If you could begin to cast this card by putting it onto the stack from your hand, you may pay [cost] and exile it with N time counters on it.
+This action doesn't use the stack," and "At the beginning of your upkeep, if this card is suspended, remove a time counter from it," and <b>"When the last time counter is removed from this card, if it's exiled, you may play it without paying its mana cost if able.
+If you don't, it remains exiled.
+If you cast a creature spell this way, it gains haste until you lose control of the spell or the permanent it becomes."</b>
 </mtg-cite>
 
 With Consign to Memory in hand, you can let the second ability resolve and counter the third and final one, so the spell stays in Exile forever.
@@ -974,8 +974,8 @@ This card is viable if your meta game has both Cradle Control, Breakfast and Ban
 
 ##### Counterbalance
 <mtg-cards names="Counterbalance"></mtg-cards>
-Personal pet card but I don't play it without Delver because you don’t have 4 DRC and 4 Mishra’s Bauble, so you only have Brainstorm (reactively), Ponder (proactively), and Fetchland + maybe Scryland (hopefully).
-It’s great against all kinds of blue cantrip decks, whether it’s combo, control or tempo.
+Personal pet card but I don't play it without Delver because you don't have 4 DRC and 4 Mishra's Bauble, so you only have Brainstorm (reactively), Ponder (proactively), and Fetchland + maybe Scryland (hopefully).
+It's great against all kinds of blue cantrip decks, whether it's combo, control or tempo.
 
 <mtg-cite name="ecobaronen">
 I liked this card quite a bit in Izzet where you also have Channeler to manipulate your top card.
@@ -1008,8 +1008,8 @@ Always worth 2 slots for me.
 <mtg-cards names="Sheoldred's Edict|Bitter Triumph|Dismember|Shoot the Sheriff|Go for the Throat|Feed the Cycle"></mtg-cards>
 
 <mtg-cite name="ecobaronen">
-My current favorite is Edict which can kill walkers (mainly Tamiyo and Karn, but also against bad decks with Teferi and Narset) and doesn’t give bonus to Nadu.
-It sometimes can’t kill the Murktide on the field which is a shame.
+My current favorite is Edict which can kill walkers (mainly Tamiyo and Karn, but also against bad decks with Teferi and Narset) and doesn't give bonus to Nadu.
+It sometimes can't kill the Murktide on the field which is a shame.
 The other ones have to do with the amount of Voidwalker/Bombardier/Brazen vs. Dreadnought/Painter/Constructs in your meta.
 </mtg-cite>
 
@@ -1035,7 +1035,7 @@ In paper, you can play your Cages to have crossover against Zenith.
 <mtg-cards names="Null Rod|Grim Monolith|Goblin Charbelcher|Lion's Eye Diamond"></mtg-cards>
 
 <mtg-cite name="ecobaronen">
-Great card these days. Mystic Forge is top8’ing every week, and Oops’ sideboard plan is now Belcher.
+Great card these days. Mystic Forge is top8'ing every week, and Oops' sideboard plan is now Belcher.
 It also beats bad Storm decks.
 </mtg-cite>
 
@@ -1043,15 +1043,15 @@ It also beats bad Storm decks.
 <mtg-cards names="Pithing Needle|Urza's Saga|Nomads en-Kor|The One Ring"></mtg-cards>
 <mtg-cite name="ecobaronen">
 This is a good one that will always find a use. Saga, Nomad, Ring, Lands etc etc.
-It’s often good deck building to play it.
+It's often good deck building to play it.
 </mtg-cite>
 
 ##### Spell Pierce/Flusterstorm
 <mtg-cards names="Spell Pierce|Flusterstorm"></mtg-cards>
 
 <mtg-cite name="ecobaronen">
-I don’t like the one-mana counters because they force me to hold up mana.
-Every mana unused in today’s Magic gets you closer to losing.
+I don't like the one-mana counters because they force me to hold up mana.
+Every mana unused in today's Magic gets you closer to losing.
 Forces, Daze and Thoughtseize will cover for me.
 </mtg-cite>
 
@@ -1065,7 +1065,7 @@ If the meta game was heavy Oops AND had a stompy deck with Cavern, I like this c
 <mtg-cards names="Thoughtseize"></mtg-cards>
 <mtg-cite name="ecobaronen">
 Playing 4th Thoughtseize in the sideboard will often be bad deck building.
-It’s fine in a lot of places, but will never shine enough to warrant a sideboard slot.
+It's fine in a lot of places, but will never shine enough to warrant a sideboard slot.
 If you like it, play 4 in the main.
 </mtg-cite>
 
@@ -1142,7 +1142,7 @@ In late 2026 with Flow State and Bilbo, Thief in the Night, discarding an instan
 </mtg-cite>
 
 <mtg-cards names="Shoot the Sheriff|Go for the Throat"></mtg-cards>
-These two cards are essentially the same, and reminiscent of Doomblade, in that they ask "What kind of creature are you fine with being unable to kill?"
+These two cards are essentially the same, and reminiscent of Doom Blade, in that they ask "What kind of creature are you fine with being unable to kill?"
 While there are many examples of creatures in Legacy that one or the other cannot kill, there are some major ones.
 Shoot the Sheriff cannot kill Dauthi Voidwalker, Brazen Borrower or Broadside Bombardiers, and Go for the Throat cannot kill Painter's Servant and Construct tokens.
 If you should decide to play Shoot the Sheriff or Go for the Throat in your 2 removal sideboard slots, those are the main creatures to look out for.
@@ -1165,7 +1165,7 @@ However its graveyard dependency competes with Nethergoyf, Bilbo, Tamiyo and Mur
 At first glance this seems like an amazing combination of graveyard hate and removal for pseudo mirrors but is has too many weaknesses against other decks.
 
 <mtg-cite name="Ecobaronen on Discord 2025-05-04 (redacted)">
-Unrealiable for both modes :-( too many bowmen around and sorcery speed, non onboard yard hate is bad against all yard decks except for Faithless Looting, bin fatty, go.
+Unreliable for both modes :-( too many bowmen around and sorcery speed, non onboard yard hate is bad against all yard decks except for Faithless Looting, bin fatty, go.
 If this was instant speed, I would love it.
 Also doesn't handle hasty bombardiers or played out painter kills.
 Or construct getting haste equipped.
@@ -1207,7 +1207,7 @@ Gifting your opponents a basic lands is at odds with the Daze-Wasteland angle bu
 | Unlicensed Hearse   | 2    | no                    | Can eventually attack and block so you don't risk overboarding against hybrid decks. Almost always prevents Delirium and Murktide Regent. 2 CMC is a lot though.                                                               | artifact removal, bounce, countermagic          | Tempo and Hybrid
 | Dauthi Voidwalker   | 2    | yes                   | Also a clock and can use their opponent's cards against them. Keeps Dragon's Rage Channeler and Nethergoyf small and prevents Murktide Regent if played early enough.                                   | creature removal, bounce, countermagic          | Tempo and Hybrid
 
-* Grafdigger's Cage: Graveyard hate that also hits Green Sun’s Zenith and Natural Order like Elves, 5c Zenith, Nadu Zenith, Cradle Control (except Grist). I don’t like it that much against UB Reanimator because it gets hit by both Brazen Borrower and Keg/Explosives/Sylex, and we can’t kill them quickly, so as long as UB Reanimator is >20% of the meta and GSZ decks have a low play rate I’d rather play one of the other options. It's also one of the few cards that completely shuts down
+* Grafdigger's Cage: Graveyard hate that also hits Green Sun's Zenith and Natural Order like Elves, 5c Zenith, Nadu Zenith, Cradle Control (except Grist). I don't like it that much against UB Reanimator because it gets hit by both Brazen Borrower and Keg/Explosives/Sylex, and we can't kill them quickly, so as long as UB Reanimator is >20% of the meta and GSZ decks have a low play rate I'd rather play one of the other options. It's also one of the few cards that completely shuts down
 * Nihil Spellbomb: Mostly played in the main deck because it replaces itself and pumps Nethergoyf but you could also put it in the side.
 
 #### Not Recommended Sideboard Cards
@@ -1219,11 +1219,11 @@ As someone who experiments a lot with off meta sideboard cards I want to tell yo
 <mtg-cards names="Winter Orb|Winter Moon"></mtg-cards>
 
 <mtg-cite name="Eco">
-Winter Orb used to see play out of aggressive daze decks to force the opponent to play on your terms while you attack them with a Delver. These days, Blue/Black Tempo is closer to a Midrange deck and can’t take advantage of it - mainly due to Tamiyo’s clues and 3-drops.
-Winter Moon is interesting but very unreliable between opposing basics, Mox Diamond and your own need to fetch duals I’m certain games. Add in the fact that multiple Boseijus see play, and you end up with a very temporary false sense of security against Lands.
+Winter Orb used to see play out of aggressive daze decks to force the opponent to play on your terms while you attack them with a Delver. These days, Blue/Black Tempo is closer to a Midrange deck and can't take advantage of it - mainly due to Tamiyo's clues and 3-drops.
+Winter Moon is interesting but very unreliable between opposing basics, Mox Diamond and your own need to fetch duals I'm certain games. Add in the fact that multiple Boseijus see play, and you end up with a very temporary false sense of security against Lands.
 </mtg-cite>
 
-* Emrakul or any other shuffle Eldrazi: I tried this out after I played against 2 Painter opponents in the same league and then didn’t face any for the next three leagues…
+* Emrakul or any other shuffle Eldrazi: I tried this out after I played against 2 Painter opponents in the same league and then didn't face any for the next three leagues…
 * Court of Cunning: Former anti-control card but probably not needed anymore after Kaito.
 When Pyroblast was popular I tried Court of Locthwain and Ravenloft Adventurer for 3 leagues but they never did anything and the Adventurer even lost me a game where my opponent just Pyrogoyfed my creature and won with the initiative.
 * Liliana of the Veil: Not powerful enough anymore.
@@ -1350,9 +1350,9 @@ We should not cheat with slow play and then when game two finishes with 8 minute
 
 Traditionally you would wait with your spells to get the best result, e.g. wait if you really need to push an opponents creature or something else comes.
 However this deck is quite mana hungry with all the cards you draw and the clues to crack, so it may often be correct to be quite liberal with your spells to maximize mana efficiency.
-Even if you don’t suspect your opponent is on nonbasic land hate it is often almost free to get basic swamp and basic island so always consider this even if you think it unlikely.
+Even if you don't suspect your opponent is on nonbasic land hate it is often almost free to get basic swamp and basic island so always consider this even if you think it unlikely.
 A great game plan of this deck is to stick an early Tamiyo and then protect it and disrupt the opponent with Wasteland, Force, Daze and removal.
-Nethergoyf doesn’t really fit that plan but it is the only card that really does damage early which can actually end the game reasonably fast other than Murktide which comes later.
+Nethergoyf doesn't really fit that plan but it is the only card that really does damage early which can actually end the game reasonably fast other than Murktide which comes later.
 This deck is super fun but is also hard to play, you need a lot of practice and care not to timeout, it is much more value focused and slower than Delver.
 
 <mtg-cite name="Minyafriend">
@@ -1374,14 +1374,14 @@ I need to smell blood or have good information to blindly wasteland the opponent
 
 ## Opponent Card Guide
 
-### Gaea’s Cradle
+### Gaea's Cradle
 <mtg-card name="Gaea's Cradle"></mtg-card>
 
-Sometimes they have a dual land and a Gaea’s Cradle in play and you have to consider which to Wasteland, don’t always automatically kill Cradle as you might be able to mana screw them completely if they have no land in hand, though it is dangerous against decks with a lot of one drop creatures like Elves.
+Sometimes they have a dual land and a Gaea's Cradle in play and you have to consider which to Wasteland, don't always automatically kill Cradle as you might be able to mana screw them completely if they have no land in hand, though it is dangerous against decks with a lot of one drop creatures like Elves.
 
-### Urza’s Saga
+### Urza's Saga
 <mtg-card name="Urza's Saga"></mtg-card>
-Before the rules change, I almost always brought Harbingers of the Sea against Saga decks because having a 3 mana 2/2 that kills a Saga and does more later was really strong on it’s own as long as you remembered to fetch basic swamp beforehand.
+Before the rules change, I almost always brought Harbingers of the Sea against Saga decks because having a 3 mana 2/2 that kills a Saga and does more later was really strong on it's own as long as you remembered to fetch basic swamp beforehand.
 Since the rules change, Harbinger may even backfire when Saga is at 2 counters already, as you now have to fend of another construct token each turn, so I don't bring it in against lightly colored Saga decks like Black Saga Storm anymore.
 You can Wasteland it with the first trigger on the stack so they never get mana.
 You can Consign to Memory any of the chapter abilities but not the activated one to create a token.
@@ -1552,14 +1552,14 @@ If you are facing one of those players, adapt accordingly.
 If you see generic UB cards, assume UB Reanimator due to higher play rate until you see Nethergoyf, Kaito or main deck Nihil Spellbomb, most of the other cards are unfortunately shared between both decks.
 It's sometimes hard to know whether you are versing the mirror or UB Reanimator even after G1 unless you see Nethergoyf, Kaito or mainboard Fatal Push (UB Tempo) or Entomb, Reanimate, Atraxa, Archon of Cruelty or Animate Dead (UB Reanimator).
 The second Undercity Sewers is also an indicator but not always.
-When in doubt, it’s better to assume Reanimator if you aren’t sure because it is played so often but I would not shave on Fatal Push then.
+When in doubt, it's better to assume Reanimator if you aren't sure because it is played so often but I would not shave on Fatal Push then.
 Due to its low play rate, I wouldn't assume Doomsday unless facing a known Doomsday player.
 
 
 Quick Tips:
-Don’t forget about Kaito!
+Don't forget about Kaito!
 For example you should always block Tamiyo if you can if they have UBx available.
-It’s very hard to remove for UB except with combat damage, so get creatures on the board quickly.
+It's very hard to remove for UB except with combat damage, so get creatures on the board quickly.
 
 
 ### UB Tempo Mirror
@@ -1610,7 +1610,7 @@ Out: FoW, Thoughtseize
 
 <mtg-cite name="Eco">
 Black Daze vs. Red Daze is a cool matchup where they fold to a lot of your cards.
-Play the matchup some more, and you’ll win more games for sure.
+Play the matchup some more, and you'll win more games for sure.
 Focus on stopping aggression and accepting Daze instead of falling behind too much.
 Sometimes we can respect Daze, but if you respect it too much, you will get run over.
 Build basics if possible.
@@ -1654,7 +1654,7 @@ Engineered Explosives may be necessary to survive long enough to stabilize with 
 On the draw you may have to cut one Kaito and you also may need to keep in some Forces even though they are bad against Pyroblast because the Cutter is so deadly and produces multiple threats.
 
 <youtube-video id="1CWAQ_oUBBw"></youtube-video>
-<youtube-video id="=r_pYbcq92_c" t="5810"></youtube-video>
+<youtube-video id="r_pYbcq92_c" t="5810"></youtube-video>
 
 #### Sideboarding
 See general sideboarding vs Red Daze decks above but you can also bring in cards that deal with Cutter and/or the tokens (which are white Monks).
@@ -1667,8 +1667,8 @@ Out (10): 4 FoW, 3 Thoughtseize, 3 Daze
 In (10): 2 Barrowgoyf, 2 Edict, 1 Mystical Dispute, 1 EE, 1 Nihil Spellbomb, 2 Hydroblast, 1 Bowmaster
 
 With this strategy you have a strong late game with great top decks but you need to play tight and hit your land drops to not die early.
-Mulliganning hands with only one colored mana source with no cantrip may be necessary as you don't have free countermagic to bridge you over.
-On the draw, bring out 1-2 Kaito and keep 1-2 Fow/Thoughtseize/Daze in, I'm not sure which ones, to not get overrun early.
+Mulliganing hands with only one colored mana source with no cantrip may be necessary as you don't have free countermagic to bridge you over.
+On the draw, bring out 1-2 Kaito and keep 1-2 FoW/Thoughtseize/Daze in, I'm not sure which ones, to not get overrun early.
 
 ### UW Blink
 <mtg-cards names="Phelia, Exuberant Shepherd|Stifle|Quantum Riddler|Tamiyo, Inquisitive Student|Teferi, Time Raveler"></mtg-cards>
@@ -1689,7 +1689,7 @@ If you have Nihil Spellbomb available and they have graveyard synergies like Mur
 ### Stiflenought
 
 <youtube-video id="rvXujBKWM6g" t="12" ></youtube-video>
-<mtg-cards names="Phyrexian Dreadnought|Nulldrifter|Doorkeeper Thrull|Stifle|Torpor Orb|Dress Down|Swords to Plowshares|Urza's Saga|Tamiyo"></mtg-cards>
+<mtg-cards names="Phyrexian Dreadnought|Nulldrifter|Doorkeeper Thrull|Stifle|Torpor Orb|Dress Down|Swords to Plowshares|Urza's Saga|Tamiyo, Inquisitive Student"></mtg-cards>
 
 Tempo/Control hybrid like us, but with higher ceiling (12/12 Dreadnought vs Nethergoyf), lower ceiling (Torpor Orb vs Nethergoyf), better removal and mana denial (often Stifle, sometimes Back to Basics).
 The deck has a low play rate and lots of variation (sometimes mono blue, sometimes Ancient Tomb + Stock Up, sometimes splash red for Pyroblast) so adapt to what you see, for example they may have Murktide Regent, Abhorrent Oculus or Curie, Emergent Intelligence.
@@ -1713,7 +1713,7 @@ The other cuts are very hard to decide, if I suspect Rest in Peace I may cut Net
 
 <mtg-cards names="Reanimate|Careful Study|Tainted Indulgence|Atraxa, Grand Unifier|Archon of Cruelty|Tamiyo, Inquisitive Student"></mtg-cards>
 
-The formerly most played and strongest deck took several of bans over multiple years including Grief, Frog and Troll of Khazad-Dûm.
+The formerly most played and strongest deck took several of bans over multiple years including Grief, Frog and Troll of Khazad-dûm.
 It used to be a tempo combo hybrid that puts you in constant danger from two angles:
 If you keep or even mulligan to a hand with grave hate and Force of Will, they could just out-tempo you with Tamiyo, Orcish Bowmasters, Murktide Regent, Brazen Borrower or Barrowgoyf.
 If you have threats and removal they would just reanimate a Fattie and against tempo the game is mostly over if a single Fattie hits the battlefield.
@@ -1721,9 +1721,9 @@ However since the Entomb ban, the tempo part of the deck is much weaker, especia
 Thus you should treat it more like a real combo deck now and prioritize not dying to their combo and your tempo plan will most likely win against theirs.
 Very skill testing but good matchup for us even though we don't run Nihil Spellbomb in the main deck anymore, but you need to be super aware of when you are shields down e.g. vs Daze and when you are safe to apply pressure.
 They may have a sideboard juke to trim on the combo and board in more creatures like Barrowgoyf, Orcish Bowmasters, Dauthi Voidwalkers, Fatal Push and more copies of Brazen Borrower and Bitter Triumph.
-However then they are just a worse tempo deck than you are so it’s probably best for them to not juke, unless they expect you to over-prepare for the reanimation plan.
+However then they are just a worse tempo deck than you are so it's probably best for them to not juke, unless they expect you to over-prepare for the reanimation plan.
 
-Before the Grief ban, graveyard hate from hand was bad due to Grief but I often get my Grafdigger’s Cage bounced by Brazen Borrower or killed by Engineered Explosives and lose anyway.
+Before the Grief ban, graveyard hate from hand was bad due to Grief but I often get my Grafdigger's Cage bounced by Brazen Borrower or killed by Engineered Explosives and lose anyway.
 Since the Grief ban your hand is a bit safer so cards like Surgical Extraction and maybe even Faerie Macabre should be better now.
 
 <mtg-cite name="Minyafriend (written before the Entomb ban)">
@@ -1759,7 +1759,7 @@ I don't recommend siding out Force of Will even with Dauthi Voidwalkers.
 <mtg-cards names="Surgical Extraction|Grafdigger's Cage|Faerie Macabre|Sheoldred's Edict"></mtg-cards>
 
 All graveyard hate (normally I have two in the sideboard).
-Don’t board in FoN as it’s not good against their fair plan and also avoid Consign to Memory, as they probably board out Animate Dead.
+Don't board in FoN as it's not good against their fair plan and also avoid Consign to Memory, as they probably board out Animate Dead.
 You can bring in/keep if mainboard a Barrowgoyf but it's risky if they Thoughtseize/Force/Daze/Push it and then reanimate it.
 
 ##### Out
@@ -2085,7 +2085,7 @@ Bowmasters are decent against Fable of the Mirror-Breaker and good against The O
 If you need more room, shave Thoughtseize.
 
 ### Cascade Crash
-<mtg-cards names="Elvish Spirit Guide|Simian Spirit Guide|Shardless Agent|Violent Outburst|Crashing Footfalls|Brazen Borrower // Petty Theft|Fire / Ice|Minsc & Boo, Timeless Heroes"></mtg-cards>
+<mtg-cards names="Elvish Spirit Guide|Simian Spirit Guide|Shardless Agent|Violent Outburst|Crashing Footfalls|Brazen Borrower // Petty Theft|Fire // Ice|Minsc & Boo, Timeless Heroes"></mtg-cards>
 
 One of our best aggro matchups because Nethergoyf and Fatal Push line up well against a pair of 4/4s.
 They have mainboard Force of Negation so consider casting important spells on their turn.
@@ -2114,7 +2114,7 @@ For example if they start off with a Chancellor of the Annex trigger, Ancient To
 This is one of the cases where UB Reanimator has an advantage as they can stabilize after a huge deficit with the large monsters.
 However those starts are rare since the banning of the three mana White Plume Adventurer so often they only get out their initiative creature on T2 which gives you time to play a Nethergoyf and then removal to take back the initiative.
 Thus I find it hard to mulligan an otherwise great hand just because it doesn't have a Force that may not even work if they have Cavern.
-All of your cards do something in the matchup and most of your sideboard is relevant as well so we need to make some hard and disciplined choices in sideboarding, mulliganning and playing of the early turns.
+All of your cards do something in the matchup and most of your sideboard is relevant as well so we need to make some hard and disciplined choices in sideboarding, mulliganing and playing of the early turns.
 Also as difficult as dealing with the Initiative can be, at least it is a 4 mana effect that you can sometimes come back from compared to a resolved The One Ring, which is almost unbeatable for us.
 
 
@@ -2129,7 +2129,7 @@ There is quite some variance so adapt to what you see:
 
 ##### In
 
-<mtg-cards names="Hydroblast|Consign to Memory|Force of Negation|Barrowgoyf|Engineered Explosives|Brazen Borrower"></mtg-cards>
+<mtg-cards names="Hydroblast|Consign to Memory|Force of Negation|Barrowgoyf|Engineered Explosives|Brazen Borrower // Petty Theft"></mtg-cards>
 
 ##### Out
 
@@ -2203,7 +2203,7 @@ You can try Tsabo's Web if there is a lot of lands (never tried it though and it
 
 ### GW Depths
 
-<mtg-cards names="Carnivorous Cultivator|Elvish Reclaimer|Knight of the Reliquary|Swords to Plowshares|Crop Rotation|Green Sun's Zenith|Thespian's Stage|Dark Depths|Wasteland"></mtg-cards>
+<mtg-cards names="Carnivorous Cultivator // Enroot|Elvish Reclaimer|Knight of the Reliquary|Swords to Plowshares|Crop Rotation|Green Sun's Zenith|Thespian's Stage|Dark Depths|Wasteland"></mtg-cards>
 
 Shares a lot of cards with the lands deck but enables both Marit Lage and its grind engine with creatures that tutor for lands.
 Unless there is a Sylvan Safekeeper in play, we usually have a turn to answer each of those creatures one for one, so it is much easier to handle for Dimir Tempo than the Life from the Loam, Exploration and Urza's Saga package from the actual lands deck.
@@ -2212,9 +2212,9 @@ A unique angle comes with the new Carnivorous Cultivator, which you can also ans
 
 #### Sideboarding
 
-Like against lands, Wastelanding in their turn is imporant if you have Force of Negation in hand, as Crop Rotation in response to your Wasteland can otherwise be a blowout.
+Like against lands, Wastelanding in their turn is important if you have Force of Negation in hand, as Crop Rotation in response to your Wasteland can otherwise be a blowout.
 Unlike against lands, you have a lot less blanks preboard, so sideboarding is lighter, with a focus on answering their creatures.
-If you aren't on a Nethergoyf build, you may have to keep a Bowmaster or two in to chump block Carniverous Cultivator, they can also be useful against Sylvan Safekeeper and Dryad Arbor.
+If you aren't on a Nethergoyf build, you may have to keep a Bowmaster or two in to chump block Carnivorous Cultivator, they can also be useful against Sylvan Safekeeper and Dryad Arbor.
 
 ##### In
 <mtg-cards names="Harbinger of the Seas|Force of Negation|Engineered Explosives|Brazen Borrower // Petty Theft|Snuff Out|Sheoldred's Edict|Tsabo's Web"></mtg-cards>
@@ -2280,7 +2280,7 @@ Against nonstandard variations with 3-4 Uro instead or in addition to Murktide y
 Fatal Push is bad against most of their deck but depending on your other removal you may need to keep two in depending on how many Tamiyos and Endurances they play.
 
 <mtg-cite name="Eco">
-Brazen is fine vs Beanstalk if you’re happy waiting for the Murktide to show up. You can keep it
+Brazen is fine vs Beanstalk if you're happy waiting for the Murktide to show up. You can keep it
 </mtg-cite>
 
 ### White-Based (Yorion) Beanstalk Control
@@ -2300,7 +2300,7 @@ They may play a few Wastelands but I wouldn't play too much around it as you are
 
 <mtg-cards names="Carpet of Flowers|Wrath of the Skies|Pyroblast"></mtg-cards>
 
-Their mainboard is already built to beat decks like ours but postboard they get even better, nullifiying Daze + Wasteland with Carpet, countering our spells with Pyroblast and wiping the board with Wrath of the Skies or even Terminus.
+Their mainboard is already built to beat decks like ours but postboard they get even better, nullifying Daze + Wasteland with Carpet, countering our spells with Pyroblast and wiping the board with Wrath of the Skies or even Terminus.
 
 ##### In
 
@@ -2338,21 +2338,21 @@ It sucks to keep Fatal Pushes in but 2 are needed against Tamiyo.
 #### Storm Basics
 <youtube-video id="4FTDEnHcrhk"></youtube-video>
 
-Let’s start a quick refresher on the basics:
+Let's start a quick refresher on the basics:
 In one of the rare cases of descriptive naming, the Legacy Storm decks are based on the Storm mechanic, which copies a spell for each spell played before it this turn.
-With a tempo or midrange deck, it is important to disrupt our opponent’s plans, so let’s look at them.
+With a tempo or midrange deck, it is important to disrupt our opponent's plans, so let's look at them.
 
 ##### Natural Tendrils
 
 <mtg-cards names="Dark Ritual|Dark Ritual|Dark Ritual|Tendrils of Agony"></mtg-cards>
 
-If the storm player, lets call her Susi Storm, casts 10 spells and follows with Tendrils of Agony, even countering the Tendrils will still lose the tempo player, let’s call him Tobi Tempo, 20 life from the copies and probably the game.
+If the storm player, lets call her Susi Storm, casts 10 spells and follows with Tendrils of Agony, even countering the Tendrils will still lose the tempo player, let's call him Tobi Tempo, 20 life from the copies and probably the game.
 However the perceptive viewer will notice that with a maximum hand size of 7, that is quite hard to achieve.
 
 <mtg-cards names="Thoughtseize|Brainstorm|Dark Ritual|Dark Ritual|Dark Ritual|Tendrils of Agony"></mtg-cards>
 
 We can be nice and helpful to our opponent by lowering our life total with Thoughtseize, Fetching, Forcing and Snuff Outing our own creatures, so they need less storm count to win.
-We can also increase the Storm count by casting our own spells in the opponent’s turn.
+We can also increase the Storm count by casting our own spells in the opponent's turn.
 While a desperate and clever opponent may be able to achieve this so called "natural" Tendrils kill, relying on our cooperation is not a reliable game plan, so they have a few others.
 
 ##### Multiple Storm Spells
@@ -2375,10 +2375,10 @@ They aren't cast and won't be counted by other spells with storm cast later in t
 ##### Empty the Warrens
 <mtg-cards names="Dark Ritual|Dark Ritual|Dark Ritual|Dark Ritual|Empty the Warrens|Tamiyo, Seasoned Scholar|Engineered Explosives"></mtg-cards>
 
-A more realistic way to beat Tempo with a low storm count is to use a slower Storm spell that gives them more value, as we don’t have a combo to finish the game in a single turn.
-Traditionally, Empty the Warrens (70% share) has given Tempo decks the difficult decision on whether we should board in an otherwise useless sweeper like Pyroclasm but UB Tempo naturally counters this with a simple Tamiyo uptick, so leave Toxic Deluge in the sideboard. Engineered Explosives should always be brought in though because it can also sweep away artifact mana and construct tokens if they have Urza’s Saga. Just be careful with Null Rod as I’ve lost to Goblins while staring at my Engineered Explosives that I can’t activate or Clues that can’t flip Tamiyo.
+A more realistic way to beat Tempo with a low storm count is to use a slower Storm spell that gives them more value, as we don't have a combo to finish the game in a single turn.
+Traditionally, Empty the Warrens (70% share) has given Tempo decks the difficult decision on whether we should board in an otherwise useless sweeper like Pyroclasm but UB Tempo naturally counters this with a simple Tamiyo uptick, so leave Toxic Deluge in the sideboard. Engineered Explosives should always be brought in though because it can also sweep away artifact mana and construct tokens if they have Urza's Saga. Just be careful with Null Rod as I've lost to Goblins while staring at my Engineered Explosives that I can't activate or Clues that can't flip Tamiyo.
 
-Creatures with Storm like Aeve and Stormscale Scion are rarely played nowadays so you shouldn’t overrespect their possibility unless you see them but it’s still important to know how they function.
+Creatures with Storm like Aeve and Stormscale Scion are rarely played nowadays so you shouldn't overrespect their possibility unless you see them but it's still important to know how they function.
 
 <mtg-cards names="Dark Ritual|Dark Ritual|Dark Ritual|Dark Ritual|Aeve, Progenitor Ooze|Engineered Explosives"></mtg-cards>
 For example, what happens when you activate an Engineered Explosives with 0 counters on it after the Susi played Aeve with storm count 4?
@@ -2389,26 +2389,26 @@ Both the original Aeve and the copy tokens will survive as they all have a mana 
 </details>
 
 <mtg-cite name="Copy rules" href="https://blogs.magicjudges.org/rules/comprehensive-rules/#rule-707">
-707.1. Some objects become or turn another object into a “copy” of a spell, permanent, or card. Some effects create a token that’s a copy of another object. [...]
+707.1. Some objects become or turn another object into a "copy" of a spell, permanent, or card. Some effects create a token that's a copy of another object. [...]
 
 
-707.2. When copying an object, the copy acquires the copiable values of the original object’s characteristics and, for an object on the stack, choices made when casting or activating it (mode, targets, the value of X, whether it was kicked, how it will affect multiple targets, and so on). The copiable values are the values derived from the text printed on the object (that text being name, mana cost, color indicator, card type, subtype, supertype, rules text, power, toughness, and/or loyalty) [...]
+707.2. When copying an object, the copy acquires the copiable values of the original object's characteristics and, for an object on the stack, choices made when casting or activating it (mode, targets, the value of X, whether it was kicked, how it will affect multiple targets, and so on). The copiable values are the values derived from the text printed on the object (that text being name, mana cost, color indicator, card type, subtype, supertype, rules text, power, toughness, and/or loyalty) [...]
 </mtg-cite>
 
 ##### Engines (section under construction)
-While those examples of natural Tendrils and Aeve Tokens are really cool, it’s much more practical to play another card first that lets you cast more cards. We call those cards “engines”.
+While those examples of natural Tendrils and Aeve Tokens are really cool, it's much more practical to play another card first that lets you cast more cards. We call those cards "engines".
 
-Some of those engines draw cards, others put them into their hand without calling it drawing, others let them play spells from exile or from the graveyard. Wherever those spells are coming from, they are usually so many that you lose if the engine resolves. So if you aren’t sure which spell to put your counterspell at, an engine is usually a good target, but some of them have different ways of counterplay, so let’s look at them in more detail.
+Some of those engines draw cards, others put them into their hand without calling it drawing, others let them play spells from exile or from the graveyard. Wherever those spells are coming from, they are usually so many that you lose if the engine resolves. So if you aren't sure which spell to put your counterspell at, an engine is usually a good target, but some of them have different ways of counterplay, so let's look at them in more detail.
 
 ###### Graveyard Recursion
-Graveyard recursion allows playing previous spells again. With Yawgmoth’s Will for 3 mana being banned, 4 mana seems to be what Wizards tolerates in Legacy for this effect, which often wins on the spot.
+Graveyard recursion allows playing previous spells again. With Yawgmoth's Will for 3 mana being banned, 4 mana seems to be what Wizards tolerates in Legacy for this effect, which often wins on the spot.
 
 Past in Flames gives your instant and sorcery cards flashback until end of turn.
 Example: Sam has an empty graveyard, a Swamp and Volcanic Island in play. How much life can she drain with a hand of Past in Flames, 3 Dark Rituals and Tendrils?
 
 <mtg-todo>TODO: adapt storm video content to book</mtg-todo>
 
-###### Suspended Gaea’s Will
+###### Suspended Gaea's Will
 See [Suspend](#suspend).
 
 ### Black Saga Storm (~ 1% Meta game)
@@ -2425,18 +2425,18 @@ Null Rods are very strong here, then you just need to beat the huge construct to
 - 4 Fatal Push, 2 Nihil Spellbomb
 + FoN, Consign, EE,
 
-Unfavored because we don’t have Delver and Bolt to close out games quickly and we also don’t run Counterbalance to lock up the game, so we give them lots of time.
-They have compact kills like LED+Echo so just stopping them once often isn’t enough and they can also kill us with large constructs if we don’t immediately have Wasteland for Saga or with Echo + Bowmasters.
+Unfavored because we don't have Delver and Bolt to close out games quickly and we also don't run Counterbalance to lock up the game, so we give them lots of time.
+They have compact kills like LED+Echo so just stopping them once often isn't enough and they can also kill us with large constructs if we don't immediately have Wasteland for Saga or with Echo + Bowmasters.
 Can be vastly improved with 1-2 Null Rods.
-Powder Keg/Filigree Silex/Engineered Explosives also helps but Powder Keg is the best as it also kills artifact lands.
+Powder Keg/Filigree Sylex/Engineered Explosives also helps but Powder Keg is the best as it also kills artifact lands.
 After playing this matchup a lot I realized:
-Nihil Spellbomb is not good enough as it only works against Gaea’s Will but not against Echo + LED due to the way priority works, so I switch them out for Grafdigger’s Cage in sideboarding (which doesn’t prevent Beseech but at least Echo).
-Their Sagas are so deadly that I bring in 2 Harbinger of the Seas just to prevent that, it’s also often a lock with Null Rod.
+Nihil Spellbomb is not good enough as it only works against Gaea's Will but not against Echo + LED due to the way priority works, so I switch them out for Grafdigger's Cage in sideboarding (which doesn't prevent Beseech but at least Echo).
+Their Sagas are so deadly that I bring in 2 Harbinger of the Seas just to prevent that, it's also often a lock with Null Rod.
 
 
 #### Quick Tips:
-Most of the time it’s correct to counter Veil of Summer as they often play that into Echo + LED.
-Tamiyo is an out to Empty the Warrens goblin tokens but it’s often hard to flip her if you don’t have Brainstorm and have a Null Rod in play as Clues are artifacts.
+Most of the time it's correct to counter Veil of Summer as they often play that into Echo + LED.
+Tamiyo is an out to Empty the Warrens goblin tokens but it's often hard to flip her if you don't have Brainstorm and have a Null Rod in play as Clues are artifacts.
  Consign to Memory can counter multiple Saga triggers
 
 #### Play Patterns and Interactions
@@ -2446,7 +2446,7 @@ Tamiyo is an out to Empty the Warrens goblin tokens but it’s often hard to fli
 If they don't already have big creatures or a Saga on 2. this soft lock can only be broken by Elvish Spirit Guide + Boseiju, Who Endures or double Bowmaster trigger.
 
 ##### Nonbo
-<mtg-cards names="Null Rod|Nihil Spellbomb|Clue"></mtg-cards>
+<mtg-cards names="Null Rod|Nihil Spellbomb"></mtg-cards>
 Especially painful if you lose to Empty the Warrens and stop your own Tamiyo flip, I always board out Nihil Spellbomb though.
 
 ##### Stop the Wheels
@@ -2473,7 +2473,7 @@ The grave hate I rate Grafdigger's Cage >> Surgical Extraction > Faerie Macabre 
 
 <mtg-cards names="Orcish Bowmasters|Veil of Summer|Elvish Spirit Guide|Carpet of Flowers|Boseiju, Who Endures"></mtg-cards>
 
-* Their Plan: Beseech + Gaea’s Will, Echo + Tendrils, Echo + Bowmasters, Constructs, maybe Empty the Warrens
+* Their Plan: Beseech + Gaea's Will, Echo + Tendrils, Echo + Bowmasters, Constructs, maybe Empty the Warrens
 
 
 ### ANT
@@ -2692,7 +2692,7 @@ If you need more space, shave Tamiyo.
 ### Planar Nexus Decks: Mystic Forge and Cloudpost Ramp
 As ramp strategies they want to establish a giant mana advantage and then overwhelm you with game ending threats until you run out of Forces or they play Ugin, Eye of the Storms, and if they ever resolve The One Ring, they never run out of cards.
 You can try to close out the game fast with Nethergoyf and Murktide while countering key spells but in my experience the best way to beat them is to stick Null Rod, respectively Harbingers of the Seas, and finish them after.
-Similar to UB Tempo and UB Reanimator, the decks have lot of overlap, but in different numbers, that are hard to differentiate, but thankfully the same sideboard cards are good against both of them though in different degrees, so take that in mind for mulliganning post board and cantripping.
+Similar to UB Tempo and UB Reanimator, the decks have lot of overlap, but in different numbers, that are hard to differentiate, but thankfully the same sideboard cards are good against both of them though in different degrees, so take that in mind for mulliganing post board and cantripping.
 For example Null Rod is the key card vs Mystic Forge but still reasonable vs Cloudpost where Harbinger of the Seas is better.
 Fatal Push is useless vs Cloudpost but may hit a Glaring Fleshraker vs Mystic Forge.
 
@@ -2818,7 +2818,7 @@ Thus, Breakfast can sometimes have the combo available but wait for protection i
 I once had an interesting situation where as UB Tempo my opponent had a Cephalid Illusionist on the battlefield and a Saga on 2 counters.
 I had no way to stop the combo and tapped out for a Ponder which included Nihil Spellbomb (but a Fatal Push would have had the same effect).
 While a Ponder shuffle had a chance of finding a way out, the shuffle would signal the opponent that I was most probably easy prey.
-Misclicking the Ponder, I fatfingered into a brilliant bluff on accident, signaling free interaction like Surgical, Fearie Macabre or Snuff Out, which caused the opponent to pass the turn with the combo in play and allowed me to play the Nihil Spellbomb.
+Misclicking the Ponder, I fat-fingered into a brilliant bluff on accident, signaling free interaction like Surgical, Faerie Macabre or Snuff Out, which caused the opponent to pass the turn with the combo in play and allowed me to play the Nihil Spellbomb.
 
 #### Videos
 
@@ -2843,7 +2843,7 @@ I rarely if ever bring it in but is Consign considerable so you don't lose to sa
 If you play Harbinger then I would not bring consigns in.
 I think you can beat this deck without the Consign but I'm starting to wonder, some breakfast players are even bringing in Soul Cauldron.
 
-<mtg-cite name="Eco">Against Breakfast, I don’t bring in graveyard hate any more (keeping Nihil is good) because every card in my deck is good against them.
+<mtg-cite name="Eco">Against Breakfast, I don't bring in graveyard hate any more (keeping Nihil is good) because every card in my deck is good against them.
 </mtg-cite>
 
 ##### In
@@ -2859,8 +2859,8 @@ Eco:
 
 Breakfast / Tempo DD / Reanimator sideboarding:
 These decks are good because they ask tough questions of their opponent.
-Against Breakfast, I don’t bring in graveyard hate any more (keeping Nihil is good) because every card in my deck is good against them.
-Thoughtseize, Push, Force, Bowmasters. Tempo DD with Tamiyo, Barrowgoyf and Murktide, I’ll have removal spells for + Forces.
+Against Breakfast, I don't bring in graveyard hate any more (keeping Nihil is good) because every card in my deck is good against them.
+Thoughtseize, Push, Force, Bowmasters. Tempo DD with Tamiyo, Barrowgoyf and Murktide, I'll have removal spells for + Forces.
 Reanimator is the same logic; graveyard hate, removal spells and Forces.
 
 
@@ -2888,7 +2888,7 @@ As sideboarding depends so much on their configuration, here are some card speci
 
 Counterbalance, Orcish Bowmasters and Tamiyo are amazing against all versions and should always stay/be brought in.
 Murktide Regent can be cut against turbo as it attacks on T4 at the earliest where the Doomsday player may already have won.
-Creature removal obviously depends on their creatures. It’s not worth bringing it in only against Thassa’s Oracle and hard cast Street Wraith. However in most cases they will bring in at least some creatures, so cutting all removal is very risky. Black removal mostly hits all their creatures, though
+Creature removal obviously depends on their creatures. It's not worth bringing it in only against Thassa's Oracle and hard cast Street Wraith. However in most cases they will bring in at least some creatures, so cutting all removal is very risky. Black removal mostly hits all their creatures, though
 Hard grave hate like Faerie Macabre is never worth it, though Surgical can be brought in as a hail Mary to shuffle their deck post Doomsday (or exile Doomsday after you discard or counter the first one) if they include so few creatures that you can sideboard out so much removal that you have nothing better to bring in.
 Value grave hate like Nihil Spellbomb and Unlicensed Hearse is only good against Murktide Regent, though it can also sometimes shrink Barrowgoyf. Unlicensed Hearse can also grow and eventually kill them.
 Force of Will may be boarded out if you think they take out the combo completely, though I still like it as it can efficiently answer Dark Ritual + X on card parity.
@@ -2943,7 +2943,7 @@ If possible I would play around Blood Moon but not if it puts you too far behind
 <mtg-cards names="Aether Vial|Stoneforge Mystic|Phelia, Exuberant Shepherd|Recruiter of the Guard|Overlord of the Balemurk|Skyclave Apparition|White Orchid Phantom|Solitude|Swords to Plowshares|Thoughtseize"></mtg-cards>
 
 <youtube-video id="X17fCga0pWE" t="4760"></youtube-video>
-<youtube-video id="=r_pYbcq92_c" t="3369"></youtube-video>
+<youtube-video id="r_pYbcq92_c" t="3369"></youtube-video>
 
 The prototypical anti-tempo deck but can sometimes be beaten with a quick card advantage engine and boardwipes after sideboarding.
 Be careful with the timer as the games are ultra grindy and there are lots of combat tricks to think about which your opponent will have more experience with.
@@ -2952,7 +2952,7 @@ Often combined with Yorion as a finisher which buries us in value by blinking al
 #### Sideboarding
 
 ##### In
-<mtg-cards names="Massacre|Toxic Deluge|Engineered Explosives|Consign to Memory|Barrowgoyf|Sheoldred's Edict|"></mtg-cards>
+<mtg-cards names="Massacre|Toxic Deluge|Engineered Explosives|Consign to Memory|Barrowgoyf|Sheoldred's Edict"></mtg-cards>
 
 Boardwipes are your best bet (and Massacre is the best of those) but I have often lost to their insane card advantage even when drawing two Massacres.
 
@@ -2960,7 +2960,7 @@ Boardwipes are your best bet (and Massacre is the best of those) but I have ofte
 <mtg-cards names="Force of Will|Daze|Orcish Bowmasters"></mtg-cards>
 
 While they have absurd amounts of card advantage, it doesn't involve drawing cards, so we board out Orcish Bowmasters.
-The initial Bowmaster ping alone isn't worth it because the number of one-toughness creatures in the new white-black builds is usually limited to four Recruiter of the Guard and a single Flickerwhisp, which still get their ETB effect, and Lion Sash, which they can grow.
+The initial Bowmaster ping alone isn't worth it because the number of one-toughness creatures in the new white-black builds is usually limited to four Recruiter of the Guard and a single Flickerwisp, which still get their ETB effect, and Lion Sash, which they can grow.
 Bowmasters can still prevent those cards from being flickered or surprise block a Phelia.
 
 <mtg-cards names="Thalia, Guardian of Thraben|Esper Sentinel|Mother of Runes|Orcish Bowmasters"></mtg-cards>
@@ -2972,7 +2972,7 @@ If they play an older mono white variant with more one-toughness one drops like 
 
 ### Cradle Control (1% Meta game)
 
-<youtube-video id="=r_pYbcq92_c" t="7791"></youtube-video>
+<youtube-video id="r_pYbcq92_c" t="7791"></youtube-video>
 
 ### Example Decklist
 Austrian Challenge @ Gamestore (Linz, Austria) 1st place by Simon Ritter 2025-06-21
@@ -3013,7 +3013,7 @@ Austrian Challenge @ Gamestore (Linz, Austria) 1st place by Simon Ritter 2025-06
 
 A fair Green-Black creature deck with a lands subtheme, sometimes with Natural Order for Atraxa.
 Like most fair non-blue creature decks, it is structurally advantaged against blue tempo decks.
-It doesn’t require critical mass so they aren't stopped by Force of Will and they have mana dorks so they aren’t that impacted by Daze and Wasteland.
+It doesn't require critical mass so they aren't stopped by Force of Will and they have mana dorks so they aren't that impacted by Daze and Wasteland.
 Still I would keep Force of Will in for tempo because you are disadvantaged in the late game.
 It is hard to beat for Tempo without board wipes like Rough/Tumble due to their large number of creatures.
 
@@ -3025,23 +3025,23 @@ Putting any land from their library into play with Elvish Reclaimer and Wight of
 * Bojuka Bog can shrink your Nethergoyf
 * Lands in the graveyard grow Elvish Reclaimer.
 * Creatures in the graveyard grow Fiend Artisan (rarely played) and and Wight of the Reliquary
-* Gaea’s Cradle provides a burst of mana, e.g. for an Endurance
+* Gaea's Cradle provides a burst of mana, e.g. for an Endurance
 * Dryad Arbor can block.
 * They may play Talon Gates of Madeira to phase out a creature but rarely.
-* However they usually don’t play Dark Depths and Maze of Ith.
+* However they usually don't play Dark Depths and Maze of Ith.
 
 * They also have Orcish Bowmaster, Endurance and (Ig)noble Hierarch so think twice before exposing your seemingly safe Kaito.
 
-On the positive side they can’t interact with countermagic outside of Veil of Summer.
-Also they can’t block fliers outside of Endurance and Birds of Paradise (rarely played).
+On the positive side they can't interact with countermagic outside of Veil of Summer.
+Also they can't block fliers outside of Endurance and Birds of Paradise (rarely played).
 
 They usually seem to have enough mana so I board out some Dazes and often leave the mana dorks alone though it depends on the situation.
-Orcish Bowmaster is nice even though they don’t draw many cards but you can kill (Ig)noble Hierarch, Birds of Paradise and so on.
+Orcish Bowmaster is nice even though they don't draw many cards but you can kill (Ig)noble Hierarch, Birds of Paradise and so on.
 Be careful not to confuse Wight and Knight: Wight sacrifices creatures and grows with them in the yard, Knight sacrifices plains or forests and grows with lands in the yard.
-Grist is really confusing: You can’t Force of Negation it, Grafdigger’s Cage doesn’t stop it from coming into play, it grows Wight. But when it’s in play you can’t kill it with creature removal. Grist is very dangerous because if it gets going you never get any creatures into play and you lost the game.
-At least you can hit it with Orcish Bowmasters, attack it with a flyer (if Grist doesn’t kill it, maybe a Brazen Borrower), but best to just counter it or the Green Sun’s Zenith for 3.
-They play 4 Green Sun’s Zenith so it may be worth it to board in Grafdigger’s Cage so they can only get Grist and a GSZ for 4 mana you can hopefully Daze or Force at that time.
-Due to the low play rate it’s not worth it to play sideboard hate specifically for them but there is some overlap like Toxic Deluge.
+Grist is really confusing: You can't Force of Negation it, Grafdigger's Cage doesn't stop it from coming into play, it grows Wight. But when it's in play you can't kill it with creature removal. Grist is very dangerous because if it gets going you never get any creatures into play and you lost the game.
+At least you can hit it with Orcish Bowmasters, attack it with a flyer (if Grist doesn't kill it, maybe a Brazen Borrower), but best to just counter it or the Green Sun's Zenith for 3.
+They play 4 Green Sun's Zenith so it may be worth it to board in Grafdigger's Cage so they can only get Grist and a GSZ for 4 mana you can hopefully Daze or Force at that time.
+Due to the low play rate it's not worth it to play sideboard hate specifically for them but there is some overlap like Toxic Deluge.
 Traditionally, Submerge is often played in tempo if you expect lots of green creature decks but with black removal not caring about the toughness of creatures, UB does rarely play it.
 Hard graveyard hate like Surgical Extraction is not worth it due to it being card disadvantage but graveyard hate that can also be a threat is very useful to shrink their X of the Reliquary, for example Emperor of Bones or maybe Unlicensed Hearse or even Nihil Spellbomb.
 You can block a big creature with Tamiyo and then brainstorm to flip it before damage. If they have Orcish Bowmasters their trigger goes on the stack first and Tamiyo flips first and fizzles the triggers.
@@ -3059,8 +3059,8 @@ Sideboarding: Similar to Cradle Control
 * In: Barrowgoyf, Hearse, Submerge, Emperor of Bones, Orcish Bowmasters, all the spot and mass removal, e.g. Fell, Shoot the Sheriff, Go for the Throat, Sheoldred's Edict, Toxic Deluge, Threads of Disloyalty (they have enchantment removal though), Submerge.
 
 *TODO: update*
-With the example list I would -1 Wasteland -4 Daze -1 Nihil Spellbomb +1 Hearse +1 Barrowgoyf +1 Sheoldred’s Edict +1 Toxic Deluge +1 Long Goodbye +1 Brazen Borrower
-Their Plan: Their plan is already good so they won’t change much, probably Collector Ouphe out and Choke in.
+With the example list I would -1 Wasteland -4 Daze -1 Nihil Spellbomb +1 Hearse +1 Barrowgoyf +1 Sheoldred's Edict +1 Toxic Deluge +1 Long Goodbye +1 Brazen Borrower
+Their Plan: Their plan is already good so they won't change much, probably Collector Ouphe out and Choke in.
 
 ### Elves (<1%)
 
@@ -3091,7 +3091,7 @@ Daze on Glimpse can also be worth it if they are low on mana.
 
 They can nullify most of your interaction and try to accumulate value over time while stalling your ground offensive by bouncing Elves with Wirewood Symbiote and Dryad Arbor with Quirion Ranger.
 A quick and large Murktide can often kill them before they accrue too much value.
-Spot removal needs to kill Wirewood Symbiote first as it cannot bounce itself unless they make it an Elf (like Mirror Entity, which noone plays in Legacy anymore).
+Spot removal needs to kill Wirewood Symbiote first as it cannot bounce itself unless they make it an Elf (like Mirror Entity, which no one plays in Legacy anymore).
 
 #### Big Creature
 
@@ -3209,12 +3209,12 @@ A mixture between lands and Pox, so a lot of similar things apply:
 * "normal" creatures like Nethergoyf and Murktide Regent have trouble getting though.
 
 However the deck has neither the explosive Exploration draws, the 20/20 Marit Lage, nor the extreme grind power of black Pox.
-They also lack the land tutors and utility lands like Karakas, Maze of Ith and Tabernacle of Pendrel Vale.
+They also lack the land tutors and utility lands like Karakas, Maze of Ith and The Tabernacle at Pendrell Vale.
 
 Unlike vs lands, Orcish Bowmasters has a lot of use here:
 * to kill their Bowmasters
 * to enable Kaito (most of the time return the Bowmasters, not the token)
-* to prevent Hogaak from being cast if they have no other creatures, cast yours with their Bowmasters trigger on the stack, so they never have an empty stack and two creatures to cast Hoogak
+* to prevent Hogaak from being cast if they have no other creatures, cast yours with their Bowmasters trigger on the stack, so they never have an empty stack and two creatures to cast Hogaak
 * as sacrifice fodder to protect your more important creatures
 
 Fetch basics unless you see Ghost Quarter.
@@ -3245,16 +3245,16 @@ Gravehate in general is quite important because Loam and Hogaak are the inevitab
 
 <a href="https://www.mtggoldfish.com/deck/visual/7366599">Sample List</a>
 
-A unique graveyard deck that requires very specific answers to beat but you shouldn’t tune your sideboard in an open field because almost noone except MafuzVanGogh currently plays it.
+A unique graveyard deck that requires very specific answers to beat but you shouldn't tune your sideboard in an open field because almost no one except MafuzVanGogh currently plays it.
 After the entomb ban mainboard grave hate is way down so this deck may become a lot better.
 How good the matchup is depends on the amount and type of grave hate you have.
 The deck takes a few turns to really go off but is quite resilient so you need to nuke the graveyard repeatedly or clock them fast.
 2-3 mainboard Nihil Spellbombs really help here.
 
 Play carefully, focus on sideboard, mulligan, early turns.
-Don’t let spells through too quickly, think what you want to counter! E.g. against most other decks you often let LED resolve but here you should counter it.
+Don't let spells through too quickly, think what you want to counter! E.g. against most other decks you often let LED resolve but here you should counter it.
 Mulligan for grave hate, they are the beatdown.
-If you don’t have grave hate, stick early threats, counter their enabler (anything that discards cards) and try to kill them quickly.
+If you don't have grave hate, stick early threats, counter their enabler (anything that discards cards) and try to kill them quickly.
 Be careful with Thoughtseize if they are low on cards because you might win them the game by being forced to discard a dredger.
 They may have a Dread Return for Thassa's Oracle combo finish.
 
@@ -3282,12 +3282,12 @@ Orcish Bowmasters is useful to remove Bridge from Below but I haven't found a le
 
 ### Brews and Rare Decks
 
-WUR Mintaurs:
+WUR Minotaurs:
 <youtube-video id="5AwtoVA4y0A" t="28"></youtube-video>
 BUG Reanimator Beans:
 <youtube-video id="5AwtoVA4y0A" t="6697"></youtube-video>
 GB Rumble Painter:
-<youtube-video id="=r_pYbcq92_c" t="31"></youtube-video>
+<youtube-video id="r_pYbcq92_c" t="31"></youtube-video>
 GBW Cosmogoyf Helm:
 <youtube-video id="ztrR7xJKJFg" t="2821"></youtube-video>
 Esper Vial:
@@ -3321,7 +3321,7 @@ I initially used the cardhoarder renting service but with 10% interest per month
 
 ### Focused Practice
 Magic is a complex game with many different skill areas that you can't focus and don't have the time go in depth all at once,
-such as mulliganning, sequencing, clock management, combat math, role assessment or bluffing.
+such as mulliganing, sequencing, clock management, combat math, role assessment or bluffing.
 For a long time I was way too stubborn to mulligan until I sat down and played a League just concentrating really hard on my starting hands and how they probably play out.
 Start with your weakest areas ask for help if you are not sure.
 
@@ -3370,7 +3370,7 @@ Many Legacy players have a lot of other commitments, like job and family, which 
 These exercises allow you to practice even if you are just sitting in the tram or waiting at the doctor's office.
 Also, focused practice allows you to train one area in isolation and can thus be even more effective than just playing games.
 
-#### Mulliganning
+#### Mulliganing
 #### First Move
 On the play in the blind, how would you play those hands?
 Those hands were given during the Ecobaronen EU Tempo Team EW 2025 preparation but due to it being private I won't give the "solutions" and the thoughts of the others but my own only.
@@ -3458,7 +3458,7 @@ If you would still like some credentials that I'm not totally clueless and the d
 In the hands of better players, the deck has won some major events but never the absolute top ones like Eternal Weekend that have been won by Mystic Forge, Red Prison, Oops, Cephalid Breakfast, ... (todo)
 My best guess is that to achieve the extreme win rates to top 8 those events requires a recent innovation and hard to beat cards that get banned afterwards like in the decks above: Vexing Bauble, Undercity Informer(?), Nadu, ...,
 or decks that are very targeted in fighting such decks, such as RUG Delver in 2023(?).
-On a positive note, this seems to keep us out of Wizard's cross hair, limiting us to splash damage and allowing us to master a fun and powerful deck for years, with Tamiyo and Flow State not even being mentioned in Wizard's ban anouncements.
+On a positive note, this seems to keep us out of Wizard's cross hair, limiting us to splash damage and allowing us to master a fun and powerful deck for years, with Tamiyo and Flow State not even being mentioned in Wizard's ban announcements.
 
 As I am spending a lot of time and money on this guide, my videos and related open source work, while supporting my family as a computer scientist with currently limited funding, and I am strictly against distracting you with advertisements,
 contributions and donations are always very welcome.
